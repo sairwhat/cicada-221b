@@ -1,0 +1,45 @@
+{
+  "app": {
+    "title": "Cicada 221B",
+    "design_width": 1280,
+    "design_height": 720,
+    "min_width": 1100,
+    "min_height": 640
+  },
+  "theme": {
+    "background": [0.0, 0.0, 0.0, 1.0],
+    "surface": [0.035, 0.035, 0.035, 1.0],
+    "surface_hover": [0.075, 0.075, 0.075, 1.0],
+    "surface_raised": [0.085, 0.085, 0.085, 1.0],
+    "border": [0.74, 0.74, 0.74, 0.55],
+    "border_hover": [0.9, 0.9, 0.9, 0.95],
+    "text": [0.965, 0.965, 0.965, 1.0],
+    "text_muted": [0.66, 0.66, 0.66, 1.0],
+    "text_faint": [0.43, 0.43, 0.43, 1.0],
+    "accent": [0.12, 1.0, 0.26, 1.0],
+    "button": [0.87, 0.87, 0.87, 1.0],
+    "button_hover": [1.0, 1.0, 1.0, 1.0],
+    "button_text": [0.04, 0.04, 0.04, 1.0],
+    "error": [1.0, 0.34, 0.34, 1.0],
+    "success": [0.34, 0.9, 0.46, 1.0],
+    "card_border": [0.83, 0.82, 0.82, 1.0],
+    "card_border_hover": [1.0, 1.0, 1.0, 1.0]
+  },
+  "globe": {
+    "meridians": 24,
+    "parallels": 11,
+    "segments": 64,
+    "speed": 0.16,
+    "thickness": 1.35,
+    "glow": 0.16,
+    "color": [0.05, 1.0, 0.18, 1.0]
+  },
+  "typography": {
+    "serif": "C:/Windows/Fonts/georgia.ttf",
+    "serif_bold": "C:/Windows/Fonts/timesbd.ttf",
+    "sans": "C:/Windows/Fonts/segoeui.ttf",
+    "sans_regular": "C:/Windows/Fonts/arial.ttf",
+    "sans_bold": "C:/Windows/Fonts/arialbd.ttf",
+    "mono": "C:/Windows/Fonts/consola.ttf"
+  }
+}

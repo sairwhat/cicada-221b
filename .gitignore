@@ -1,0 +1,27 @@
+# CMake / CLion build output
+cmake-build-*/
+cmake-build-*/.cmake/
+build/
+out/
+
+# User-specific IDE state (CLion regenerates these)
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
+
+# Local runtime data that should not be committed
+data/users.json
+data/posts.json
+data/posts/
+data/users.json.tmp
+data/posts.json.tmp
+data/avatars/*
+!data/avatars/.gitkeep
+
+# Local IDE project settings
+.idea/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
